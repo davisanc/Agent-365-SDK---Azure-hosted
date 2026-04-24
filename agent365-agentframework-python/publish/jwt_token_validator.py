@@ -12,10 +12,18 @@ logger = logging.getLogger(__name__)
 class JwtTokenValidator:
     def __init__(self, configuration):
         self.configuration = configuration
-        # Use MicrosoftAppIdUri from environment or config for audience validation
+        # Use bot app ID and URI from environment for audience validation
         import os
-        self.CLIENT_ID_URI = os.getenv("MICROSOFTAPPIDURI") or getattr(configuration, "MicrosoftAppIdUri", None)
-        self.CLIENT_ID = os.getenv("MicrosoftAppId") or getattr(configuration, "MicrosoftAppId", None)
+        self.CLIENT_ID_URI = (
+            os.getenv("AZURE_APP_ID_URI") or 
+            os.getenv("MICROSOFTAPPIDURI") or 
+            getattr(configuration, "MicrosoftAppIdUri", None)
+        )
+        self.CLIENT_ID = (
+            os.getenv("AZURE_APP_ID") or 
+            os.getenv("MicrosoftAppId") or 
+            getattr(configuration, "MicrosoftAppId", None)
+        )
 
     async def validate_token(self, token: str):
         logger.debug("Validating JWT token.")
@@ -27,7 +35,11 @@ class JwtTokenValidator:
             leeway=300.0,
             options={"verify_aud": False},
         )
-        expected_aud_values = [self.CLIENT_ID_URI, self.CLIENT_ID]
+        # Accept agent instance ID, agent blueprint ID, and bot app ID variants as valid audiences
+        import os
+        agent_id = os.getenv("AGENT_ID")
+        agent_blueprint_id = os.getenv("AGENT_BLUEPRINT_ID")
+        expected_aud_values = [self.CLIENT_ID_URI, self.CLIENT_ID, agent_id, agent_blueprint_id]
         if decoded_token["aud"] not in expected_aud_values:
             logger.error(f"Invalid audience: {decoded_token['aud']} (expected one of: {expected_aud_values})", stack_info=True)
             raise ValueError(f"Invalid audience. Got: {decoded_token['aud']}, expected one of: {expected_aud_values}")

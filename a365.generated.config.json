@@ -1,37 +1,79 @@
 {
-  "managedIdentityPrincipalId": "d39e11e2-0a95-4c19-8d2d-b26850dc967f",
-  "agentBlueprintId": "dc41ddbf-59e3-405d-b301-bc973c31f595",
-  "agentBlueprintObjectId": "dc41ddbf-59e3-405d-b301-bc973c31f595",
-  "agentBlueprintServicePrincipalObjectId": null,
+  "managedIdentityPrincipalId": "39e575ef-2e86-4d20-9c09-2cecb9c0ff40",
+  "agentBlueprintId": "2284d020-94c4-401a-8b6b-fefb0b3e88b9",
+  "agentBlueprintObjectId": "2284d020-94c4-401a-8b6b-fefb0b3e88b9",
+  "agentBlueprintServicePrincipalObjectId": "5e133d83-6269-40f7-a9a3-e0182a3139e3",
   "AgenticAppId": null,
   "AgenticUserId": null,
-  "agentBlueprintClientSecret": null,
-  "agentBlueprintClientSecretProtected": false,
-  "botId": "dc41ddbf-59e3-405d-b301-bc973c31f595",
-  "botMsaAppId": "dc41ddbf-59e3-405d-b301-bc973c31f595",
-  "botMessagingEndpoint": "https://collabagent-webapp.azurewebsites.net/api/messages",
+  "agentBlueprintClientSecret": "AQAAANCMnd8BFdERjHoAwE/Cl\u002BsBAAAA9GebMEUyYU2tr7ZkMzHzsgAAAAACAAAAAAAQZgAAAAEAACAAAACmxbYoKgKrW6JvWZ3FBDvK8zk5bbGnX7JkQnLor5BwEgAAAAAOgAAAAAIAACAAAAAohrNGhaL83r43M8bswlv0PdUfUJzDlOJMfL3kN3DuZDAAAABuaxxx37CEqfCLrNjUBQmNy4TYigSFs1q0pVZYp7lsh6hFvh98F/EEVjp5GSaysQ1AAAAA6uacWQRxJ4wbDdniDeBVs8yXTeMLwJWKuUYWmYy9H/mWKx4wxUdw5sgmPi1W5SC7Q5q7FgDLwsXVG3h198S\u002BKg==",
+  "agentBlueprintClientSecretProtected": true,
+  "botId": "2284d020-94c4-401a-8b6b-fefb0b3e88b9",
+  "botMsaAppId": "2284d020-94c4-401a-8b6b-fefb0b3e88b9",
+  "botMessagingEndpoint": "https://collabagent-webapp-a365sdk-v2.azurewebsites.net/api/messages",
   "resourceConsents": [
     {
       "resourceName": "Microsoft Graph",
       "resourceAppId": "00000003-0000-0000-c000-000000000000",
-      "consentUrl": "https://login.microsoftonline.com/7237f4ea-aeb0-4bad-bef0-60c7bd5b9504/v2.0/adminconsent?client_id=dc41ddbf-59e3-405d-b301-bc973c31f595\u0026scope=Mail.ReadWrite%20Mail.Send%20Chat.ReadWrite%20User.Read.All%20Sites.Read.All\u0026redirect_uri=https://entra.microsoft.com/TokenAuthorize\u0026state=xyz123",
+      "consentUrl": "https://login.microsoftonline.com/14076064-f7dc-48ad-92e4-86c24e305301/v2.0/adminconsent?client_id=9e5ef0e8-ad14-468d-b5fc-decf4acfcf7d\u0026scope=Mail.ReadWrite%20Mail.Send%20Chat.ReadWrite%20User.Read.All%20Sites.Read.All\u0026redirect_uri=https://entra.microsoft.com/TokenAuthorize\u0026state=xyz123",
       "consentGranted": true,
-      "consentTimestamp": "2026-02-10T02:18:18.3432024Z",
+      "consentTimestamp": "2026-03-13T13:14:26.1558855Z",
       "scopes": [
         "Mail.ReadWrite",
         "Mail.Send",
         "Chat.ReadWrite",
         "User.Read.All",
         "Sites.Read.All"
-      ]
+      ],
+      "inheritablePermissionsConfigured": true,
+      "inheritablePermissionsAlreadyExist": false
+    },
+    {
+      "resourceName": "Agent 365 Tools",
+      "resourceAppId": "ea9ffc3e-8a23-4a7d-836d-234d7c7565c1",
+      "consentGranted": true,
+      "consentTimestamp": "2026-03-13T13:15:59.1257564Z",
+      "scopes": [
+        "McpServers.Calendar.All",
+        "McpServers.Knowledge.All",
+        "McpServers.Mail.All",
+        "McpServers.OneDriveSharepoint.All",
+        "McpServers.SharepointLists.All",
+        "McpServers.Word.All",
+        "McpServersMetadata.Read.All"
+      ],
+      "inheritablePermissionsConfigured": true,
+      "inheritablePermissionsAlreadyExist": false
+    },
+    {
+      "resourceName": "Messaging Bot API",
+      "resourceAppId": "5a807f24-c9de-44ee-a3a7-329e88a00ffc",
+      "consentGranted": true,
+      "consentTimestamp": "2026-03-13T13:16:02.5406645Z",
+      "scopes": [
+        "Authorization.ReadWrite",
+        "user_impersonation"
+      ],
+      "inheritablePermissionsConfigured": true,
+      "inheritablePermissionsAlreadyExist": false
+    },
+    {
+      "resourceName": "Observability API",
+      "resourceAppId": "9b975845-388f-4429-889e-eab1ef63949c",
+      "consentGranted": true,
+      "consentTimestamp": "2026-03-13T13:16:05.8834149Z",
+      "scopes": [
+        "user_impersonation"
+      ],
+      "inheritablePermissionsConfigured": true,
+      "inheritablePermissionsAlreadyExist": false
     }
   ],
   "deploymentLastTimestamp": null,
   "deploymentLastStatus": null,
   "deploymentLastCommitHash": null,
   "deploymentLastBuildId": null,
-  "lastUpdated": "2026-02-10T02:18:27.5296318Z",
-  "cliVersion": "1.1.62.13773",
+  "lastUpdated": "2026-03-13T13:16:05.8835657Z",
+  "cliVersion": "1.1.48.44627",
   "completed": true,
-  "completedAt": "2026-02-10T02:18:27.5278852Z"
+  "completedAt": "2026-03-13T13:15:52.8605191Z"
 }

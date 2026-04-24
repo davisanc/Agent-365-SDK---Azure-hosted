@@ -1,6 +1,6 @@
 [build]
 platform = "python"
-version = "3.13"
+version = "3.12"
 build-command = "pip install -r requirements.txt"
 
 [run]

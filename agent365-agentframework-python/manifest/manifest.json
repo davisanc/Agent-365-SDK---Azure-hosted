@@ -1,9 +1,9 @@
 {
   "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/vdevPreview/MicrosoftTeams.schema.json",
-  "id": "dc41ddbf-59e3-405d-b301-bc973c31f595",
+  "id": "2284d020-94c4-401a-8b6b-fefb0b3e88b9",
   "name": {
-    "short": "CollabAgent Blueprint",
-    "full": "CollabAgent Blueprint"
+    "short": "CollabAgent A365SDK",
+    "full": "CollabAgent A365SDK"
   },
   "description": {
     "short": "This sample is the Hello World for building enterprise-grade AI agents.",
@@ -14,7 +14,7 @@
     "color": "color.png"
   },
   "accentColor": "#9ec9d9",
-  "version": "1.1.6",
+  "version": "1.1.7",
   "manifestVersion": "devPreview",
   "developer": {
     "name": "Microsoft Corporation",
@@ -31,8 +31,11 @@
   ],
   "bots": [
     {
-      "botId": "dc41ddbf-59e3-405d-b301-bc973c31f595",
-      "scopes": ["team", "personal"],
+      "botId": "2284d020-94c4-401a-8b6b-fefb0b3e88b9",
+      "scopes": [
+        "team",
+        "personal"
+      ],
       "commandLists": [],
       "supportsFiles": false,
       "isNotificationOnly": false
